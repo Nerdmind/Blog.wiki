@@ -64,6 +64,9 @@ Represents a single post to display within the feed template.
 ## Template `html/page/item.php`
 Represents a single page to display within the list template.
 
+* `$PAGE`: [See reference for `@PAGE`]
+* `$USER`: [See reference for `@USER`]
+
 ## Template `html/page/list.php`
 Overview template which contains the site navigation and a list of page items to be displayed.
 
@@ -71,8 +74,6 @@ Overview template which contains the site navigation and a list of page items to
 * `$PAGEINATION['THIS']`: Contains the current site number of the list navigation
 * `$PAGEINATION['LAST']`: Contains the last site number of the list navigation
 * `$PAGEINATION['HTML']`: Contains the pageination template with the list navigation
-
-* `$PAGE`: [See reference for `@PAGE`]
 
 ## Template `html/page/main.php`
 Main template for a single page.
@@ -85,6 +86,9 @@ Main template for a single page.
 ## Template `html/post/item.php`
 Represents a single post to display within the list template.
 
+* `$POST`: [See reference for `@POST`]
+* `$USER`: [See reference for `@USER`]
+
 ## Template `html/post/list.php`
 Overview template which contains the site navigation and a list of post items to be displayed.
 
@@ -92,8 +96,6 @@ Overview template which contains the site navigation and a list of post items to
 * `$PAGEINATION['THIS']`: Contains the current site number of the list navigation
 * `$PAGEINATION['LAST']`: Contains the last site number of the list navigation
 * `$PAGEINATION['HTML']`: Contains the pageination template with the list navigation
-
-* `$POST`: [See reference for `@POST`]
 
 ## Template `html/post/main.php`
 Main template for a single post.
@@ -127,6 +129,19 @@ Result template with a list of posts and the formular to repeat the search.
 * `$FORM['OPTIONS']['D']`: Contains a list of possible days to select
 * `$FORM['OPTIONS']['M']`: Contains a list of possible months to select
 * `$FORM['OPTIONS']['Y']`: Contains a list of possible years to select
+
+## Template `html/user/item.php`
+Represents a single user to display within the list template.
+
+* `$USER`: [See reference for `@USER`]
+
+## Template `html/user/list.php`
+Overview template which contains the site navigation and a list of user items to be displayed.
+
+* `$LIST['USERS']`: Contains a list of user items for the current site
+* `$PAGEINATION['THIS']`: Contains the current site number of the list navigation
+* `$PAGEINATION['LAST']`: Contains the last site number of the list navigation
+* `$PAGEINATION['HTML']`: Contains the pageination template with the list navigation
 
 ## Template `html/user/main.php`
 Main template for a single user.
