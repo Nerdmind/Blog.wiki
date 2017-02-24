@@ -6,7 +6,7 @@ This is the core language which will be used. A corresponding language file **mu
 * `CORE.LANGUAGE`: [string: `'en'`]
 
 ## ETag configuration
-If this parameter is set to `TRUE`, the system will generate an `ETag` header which includes a hash of the configuration and the timestamps of the last published items and sends them to the client. The client will cache this header and sends them with each further request in the request header to the application. If the hash which the appplication now again creates is not the same as the one from the request header (which means that no new items was published), the application exit and returns the `304 Not Modified` response header.
+If this parameter is set to `TRUE`, the system will generate an `ETag` header which includes a hash of the configuration and the timestamps of the last published items and sends them to the client. The client will cache this header and sends them with each further request in the request header to the application. If the hash which the appplication now again creates is not the same as the one from the request header (which means that no new items was published), the application exit and returns the `304 Not Modified` response header without.
 
 * `CORE.SEND_304`: [boolean: `TRUE`|`FALSE`]
 
@@ -28,7 +28,7 @@ Database and hostname with login credentials to authenticate to the MySQL server
 * `DATABASE.PASSWORD`: [string: `'#passwd#'`]
 
 ## Backend
-Settings for administration area. A corresponding language file **must exists** within the template directory defined by `ADMIN.TEMPLATE`!
+Settings for administration area. A corresponding language file **must exists** within the template directory of the template defined by `ADMIN.TEMPLATE`!
 
 * `ADMIN.TEMPLATE`: [string: `'admin'`]
 * `ADMIN.LANGUAGE`: [string: `'en'`]
