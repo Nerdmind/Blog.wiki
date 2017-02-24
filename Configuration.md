@@ -1,4 +1,3 @@
-# Configuration settings
 This document describes the available configuration settings from the `configuration.php` file in more detail.
 
 ## Language configuration

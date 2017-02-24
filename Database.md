@@ -1,5 +1,3 @@
-# Documentation: Database structure
-
 ## Table `page` [`InnoDB`]
 In this table are all created page objects stored and will be removed if the admin deletes them.
 
