@@ -42,7 +42,7 @@ Template directory and language (from `template/{template_name}/lang/`) to use.
 ## Paths
 Protocol, hostname and base directory for your installation.
 
-* `PATHINFO.PROT`: [string: `'https://'`]
+* `PATHINFO.PROT`: [string: `'https'`]
 * `PATHINFO.HOST`: [string: `'example.org'`]
 * `PATHINFO.BASE`: [string: `'sub/directory/'`]
 
