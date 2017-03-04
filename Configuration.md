@@ -40,7 +40,7 @@ Template directory and language (from `template/{template_name}/lang/`) to use.
 * `TEMPLATE.LANG`: [string: `'en'`]
 
 ## Paths
-Protocol, hostname and base directory for your installation. If you change the base directory, you also have to change the `RewriteBase` directive within your `.htaccess` file to a value like `RewriteBase /sub/directory/`!
+Protocol, hostname and base directory for your installation.
 
 * `PATHINFO.PROT`: [string: `'https://'`]
 * `PATHINFO.HOST`: [string: `'example.org'`]
