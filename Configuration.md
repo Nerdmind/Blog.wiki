@@ -60,7 +60,7 @@ Number of items to display within the RSS feed.
 * `POST.FEED_SIZE`: [integer: `25`]
 
 ## Slug URLs
-Enable or disable the use of slug URLs for page items. If disabled, the unique primary item ID is used instead.
+Enable or disable the use of slug URLs for item permalinks. If disabled, the unique primary item ID is used instead.
 
 * `PAGE.SLUG_URLS`: [boolean: `TRUE`|`FALSE`]
 * `POST.SLUG_URLS`: [boolean: `TRUE`|`FALSE`]
