@@ -97,6 +97,8 @@ The `ORDER BY` clause for item sorting on item overview sites. You can use each 
 ## Feed sort
 The `ORDER BY` clause for item sorting within the RSS feed. You can use each column from the database table to sort and you also can combine multiple columns together. See the MySQL documentation for `ORDER BY` for more information.
 
+**Note:** It depends on the RSS reader how the content is sorted. The settings here are only for the sorting of the content in the XML source code, but it is nevertheless a good idea to sort them as they should appear in the RSS reader.
+
 * `PAGE.FEED_SORT`: [string: `'time_insert DESC'`]
 * `POST.FEED_SORT`: [string: `'time_insert DESC'`]
 
