@@ -87,14 +87,14 @@ Number of characters from the items content to display within the `<meta>` descr
 * `POST.DESCRIPTION_SIZE`: [integer: `200`]
 * `USER.DESCRIPTION_SIZE`: [integer: `200`]
 
-## List sort
+## List sorting
 The `ORDER BY` clause for item sorting on item overview sites. You can use each column from the database table to sort and you also can combine multiple columns together. See the MySQL documentation for `ORDER BY` for more information.
 
 * `PAGE.LIST_SORT`: [string: `'time_insert DESC'`]
 * `POST.LIST_SORT`: [string: `'time_insert DESC'`]
 * `USER.LIST_SORT`: [string: `'time_insert DESC'`]
 
-## Feed sort
+## Feed sorting
 The `ORDER BY` clause for item sorting within the RSS feed. You can use each column from the database table to sort and you also can combine multiple columns together. See the MySQL documentation for `ORDER BY` for more information.
 
 **Note:** It depends on the RSS reader how the content is sorted. The settings here are only for the sorting of the content in the XML source code, but it is nevertheless a good idea to sort them as they should appear in the RSS reader.
