@@ -11,7 +11,8 @@ You can link resources which are located anywhere within your installation dynam
 `https://hostname/rsrc/image/foobar.jpg`
 
 ### Combined with markdown syntax for displaying images
-* Write `![A foobar image]({FILE["image/foobar.jpg"]})` into the editor and get `<img src="https://hostname/rsrc/image/foobar.jpg" alt="A foobar image" />`
+* Write `![A foobar image]({FILE["image/foobar.jpg"]})` into the editor and get:  
+`<img src="https://hostname/rsrc/image/foobar.jpg" alt="A foobar image" />`
 
 ## Dynamic linking of pages, posts and users
 You have to know the unique ID of the item which you can find in the administration area, so that the system can identify it and replace the code with the items URL (if you put an ID into the syntax which does not exists, the output in your HTML will be just `{undefined}`):
