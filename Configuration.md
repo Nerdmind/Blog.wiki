@@ -69,9 +69,9 @@ Enable or disable the use of slug URLs for item permalinks. If disabled, the uni
 ## Directories
 Item base directories relative to your base directory where the application is installed.
 
-* `PAGE.DIRECTORY`: [string: `'page/'`]
-* `POST.DIRECTORY`: [string: `'post/'`]
-* `USER.DIRECTORY`: [string: `'user/'`]
+* `PAGE.DIRECTORY`: [string: `'page'`]
+* `POST.DIRECTORY`: [string: `'post'`]
+* `USER.DIRECTORY`: [string: `'user'`]
 
 ## Emoticons
 Enable or disable parsing of emoticons for the body of the item.
