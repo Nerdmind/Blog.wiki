@@ -36,7 +36,7 @@ Settings for the administration area. A corresponding language file **must exist
 ## Template
 Template directory and language (from `template/{template_name}/lang/`) to use.
 
-* `TEMPLATE.NAME`: [string: `'standard'`]
+* `TEMPLATE.NAME`: [string: `'default'`]
 * `TEMPLATE.LANG`: [string: `'en'`]
 
 ## Paths
