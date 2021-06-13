@@ -64,7 +64,6 @@ Number of items to display per-site on overview sites.
 * `PAGE.LIST_SIZE`: [integer: `10`]
 * `POST.LIST_SIZE`: [integer: `10`]
 * `USER.LIST_SIZE`: [integer: `10`]
-
 * `ADMIN.PAGE.LIST_SIZE`: [integer: `12`]
 * `ADMIN.POST.LIST_SIZE`: [integer: `12`]
 * `ADMIN.USER.LIST_SIZE`: [integer: `10`]
@@ -116,7 +115,6 @@ The `ORDER BY` clause for item sorting on item overview sites. You can use each 
 * `PAGE.LIST_SORT`: [string: `'time_insert DESC'`]
 * `POST.LIST_SORT`: [string: `'time_insert DESC'`]
 * `USER.LIST_SORT`: [string: `'time_insert DESC'`]
-
 * `ADMIN.PAGE.LIST_SORT`: [string: `'time_insert DESC'`]
 * `ADMIN.POST.LIST_SORT`: [string: `'time_insert DESC'`]
 * `ADMIN.USER.LIST_SORT`: [string: `'time_insert DESC'`]
