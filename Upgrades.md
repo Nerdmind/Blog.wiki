@@ -1,4 +1,3 @@
-# Upgrade instructions
 This document describes how to upgrade the application and perform eventual database schema upgrades from an older release to a newer release.
 
 For example, if you are coming from `v2.1.2`, you need to perform all database schema upgrades *after* `v2.1.2` (in sequential order) till the release to which you want to upgrade.
