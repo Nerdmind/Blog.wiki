@@ -1,3 +1,8 @@
+## Table `migration` [`InnoDB`]
+This is an internal information table used for database schema upgrades and must contain only one row. Never modify this table manually unless you know what you are doing.
+
+* Column `schema_version`: Contains the current schema version of the database structure.
+
 ## Table `page` [`InnoDB`]
 In this table are all created page objects stored and will be removed if the admin deletes them.
 
