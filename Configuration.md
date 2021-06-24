@@ -39,6 +39,11 @@ Database and hostname with login credentials to authenticate to the MariaDB/MySQ
 * `DATABASE.USERNAME`: [string: `'john_doe'`]
 * `DATABASE.PASSWORD`: [string: `'#passwd#'`]
 
+## Migrator
+Enable or disable the Migrator which checks for outstanding database schema migrations.
+
+* `MIGRATOR.ENABLED`: [bool: `TRUE`|`FALSE`]
+
 ## Backend
 Settings for the administration area. A corresponding language file **must exists** within the template directory of the template defined by `ADMIN.TEMPLATE`!
 
