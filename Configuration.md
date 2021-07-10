@@ -79,7 +79,6 @@ Number of items to display per-site on overview sites.
 Number of items to display within the RSS feed.
 
 * `PAGE.FEED_SIZE`: [integer: `25`]
-* `POST.FEED_SIZE`: [integer: `25`]
 
 ## Slug URLs
 Enable or disable the use of slug URLs for item permalinks. If disabled, the unique primary item ID is used instead.
@@ -137,11 +136,9 @@ The `ORDER BY` clause for item sorting within the RSS feed. You can use each col
 
 **Note:** It depends on the RSS reader how the content is sorted. The settings here are only for the sorting of the content **in the raw XML** source code, but it is nevertheless a good idea to sort them in the order as they shall appear in the RSS reader.
 
-* `PAGE.FEED_SORT`: [string: `'time_insert DESC'`]
 * `POST.FEED_SORT`: [string: `'time_insert DESC'`]
 
 ## Feed `<guid>` hash
 Item attributes (database columns) to use to generate the `<guid>` value for the RSS feed items.
 
-* `PAGE.FEED_GUID`: [array: `['id', 'time_insert']`]
 * `POST.FEED_GUID`: [array: `['id', 'time_insert']`]
