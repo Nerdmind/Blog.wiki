@@ -1,36 +1,83 @@
-If you wanna link an item of your blog application, please don't put the absolute URL hardcoded into the content editor. What if you want to change your blogs address (or just the base directory) in the future? You would have to change all the hardcoded links in your content. This is not cool! Therefore, you can use the following special syntax within the content editor to link any resource of your installation dynamically.
+If you want to reference another item (e.g. a post or a category) in your content, please do not put the URL to it hardcoded into the editor. Consider what happens if you change your blog's address (or just the base directory) in the future. You would need to change all the hardcoded URLs in your content which is inflexible and not cool. Therefore, you can use the following so-called [*content functions*](Content_Functions) to link an item or a resource of your installation dynamically within your Markdown content.
 
-**Note:** You can combine these codes with markdown syntax because the special codes are processed before the markdown parser walks through the content. The markdown parser will never see the original syntax of this special codes, but rather the result (an absolute URL) of those.
+**Note:** You can combine these functions with Markdown syntax since they are processed and transformed before the Markdown parser finally transforms the content to HTML. There is even the possibility [to add your own custom functions](Content_Functions#how-to-add-custom-functions).
 
-## Dynamic linking of resources
-You can link resources which are located anywhere within your installation dynamically, either relative to your base directory or relative to your `rsrc` directory where you store your files like images and other stuff (this is the preferred method to include an image within your items content):
+## Relative URLs
+You can link any resource (e.g. a file) which is located anywhere within your document root dynamically, either relative to your base directory (the installation directory) or relative to the `rsrc` directory where you store your files, images and other stuff. The `BASE_URL` and `FILE_URL` functions will return the pure plain text URL (extended by the first argument).
 
-* Write `{BASE["other/directory/"]}` into the editor and get:  
-`https://hostname/other/directory/`
-* Write `{FILE["image/foobar.jpg"]}` into the editor and get:  
-`https://hostname/rsrc/image/foobar.jpg`
+### Example #1
+~~~markdown
+Hello there. Check out [the README]({BASE_URL: "readme.md"})!
+~~~
+~~~markdown
+<!-- Result after the functions were transformed: -->
+Hello there. Check out [the README](https://blog.git/readme.md)!
+~~~
+~~~html
+<!-- Final result after the Markdown was parsed: -->
+Hello there. Check out <a href="https://blog.git/readme.md">the README</a>!
+~~~
 
-### Combined with markdown syntax for displaying images
-* Write `![A foobar image]({FILE["image/foobar.jpg"]})` into the editor and get:  
-`<img src="https://hostname/rsrc/image/foobar.jpg" alt="A foobar image" />`
+### Example #2
+~~~markdown
+![A cute kitten]({FILE_URL: "image/content/kitten.jpg"} "Look at this!")
+~~~
+~~~markdown
+<!-- Result after the functions were transformed: -->
+![A cute kitten](https://blog.git/rsrc/image/content/kitten.jpg "Look at this!")
+~~~
+~~~html
+<!-- Final result after the Markdown was parsed: -->
+<img src="https://blog.git/rsrc/image/content/kitten.jpg" alt="A cute kitten" title="Look at this!" />
+~~~
 
-## Dynamic linking of pages, posts and users
-You have to know the unique ID of the item which you can find in the administration area, so that the system can identify it and replace the code with the items URL (if you put an ID into the syntax which does not exist, the output in your HTML will be just `{undefined}`):
+## Linking items in your content (categories, pages, posts and users)
+The following examples show you how to link a post in the content editor from any other item.
 
-* Write `{PAGE[123]}` into the editor and get:  
-`https://hostname/page/page-with-id-123/`
-* Write `{POST[123]}` into the editor and get:  
-`https://hostname/post/post-with-id-123/`
-* Write `{USER[123]}` into the editor and get:  
-`https://hostname/user/user-with-id-123/`
+Instead of returing just the pure URL like the `BASE_URL` or `FILE_URL` functions do, the item functions returning the complete Markdown formatted hyperlink syntax (including the text for the `title` attribute).
 
-### Combined with markdown syntax for URL linking:
-* Write `[A cool page]({PAGE[123]})` into the editor and get:  
-`<a href="https://hostname/page/page-with-id-123/">A cool page</a>`
-* Write `[A cool post]({POST[123]})` into the editor and get:  
-`<a href="https://hostname/post/post-with-id-123/">A cool post</a>`
-* Write `[A cool user]({USER[123]})` into the editor and get:  
-`<a href="https://hostname/user/user-with-id-123/">A cool user</a>`
+The first argument is expected to be the unique ID of the item (which you can find in the administration area). If the second argument is present, it will be used as the hyperlink text; if it is omitted, the post title will be used as the hyperlink text. The third and last argument, if present, is used to customize the text for the `title` attribute of the final HTML's `<a>` tag.
+
+### Example #1
+~~~markdown
+Hello there! Check out this post: {POST: 1}
+~~~
+~~~markdown
+<!-- Result after the functions were transformed: -->
+Hello there! Check out this post: [»Hello World!«](https://blog.git/post/hello-world/ "Post »Hello World!«")
+~~~
+~~~html
+<!-- Final result after the Markdown was parsed: -->
+Hello there! Check out this post: <a href="https://blog.git/post/hello-world/" title="Post »Hello World!«">»Hello World!«</a>
+~~~
+
+### Example #2
+~~~markdown
+Hello there! Check out {POST: 1, "this post"}!
+~~~
+~~~markdown
+<!-- Result after the functions were transformed: -->
+Hello there! Check out [this post](https://blog.git/post/hello-world/ "Post »Hello World!«")!
+~~~
+~~~html
+<!-- Final result after the Markdown was parsed: -->
+Hello there! Check out <a href="https://blog.git/post/hello-world/" title="Post »Hello World!«">this post</a>!
+~~~
+
+### Example #3
+~~~markdown
+Hello there! Check out {POST: 1, "this post", "Click to show post"}!
+~~~
+~~~markdown
+<!-- Result after the functions were transformed: -->
+Hello there! Check out [this post](https://blog.git/post/hello-world/ "Click to show post")!
+~~~
+~~~html
+<!-- Final result after the Markdown was parsed: -->
+Hello there! Check out <a href="https://blog.git/post/hello-world/" title="Click to show post">this post</a>!
+~~~
+
+**Note:** The same syntax can also be used for the `CATEGORY`, `PAGE` and `USER` functions!
 
 
 
