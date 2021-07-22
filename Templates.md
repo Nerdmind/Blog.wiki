@@ -81,33 +81,25 @@ This is the default startpage template which contains a list with the last posts
 Overview template which contains the site navigation and a list of category items to be displayed.
 
 * `$LIST['CATEGORIES']`: Contains a list of category items for the current site
-* `$PAGINATION['THIS']`: Contains the current site number of the list navigation
-* `$PAGINATION['LAST']`: Contains the last site number of the list navigation
-* `$PAGINATION['HTML']`: Contains the pagination template with the list navigation
+* `$PAGINATION`: [See reference for `@PAGINATION`]
 
 ## Page List Template `html/page/list.php`
 Overview template which contains the site navigation and a list of page items to be displayed.
 
 * `$LIST['PAGES']`: Contains a list of page items for the current site
-* `$PAGINATION['THIS']`: Contains the current site number of the list navigation
-* `$PAGINATION['LAST']`: Contains the last site number of the list navigation
-* `$PAGINATION['HTML']`: Contains the pagination template with the list navigation
+* `$PAGINATION`: [See reference for `@PAGINATION`]
 
 ## Post List Template `html/post/list.php`
 Overview template which contains the site navigation and a list of post items to be displayed.
 
 * `$LIST['POSTS']`: Contains a list of post items for the current site
-* `$PAGINATION['THIS']`: Contains the current site number of the list navigation
-* `$PAGINATION['LAST']`: Contains the last site number of the list navigation
-* `$PAGINATION['HTML']`: Contains the pagination template with the list navigation
+* `$PAGINATION`: [See reference for `@PAGINATION`]
 
 ## User List Template `html/user/list.php`
 Overview template which contains the site navigation and a list of user items to be displayed.
 
 * `$LIST['USERS']`: Contains a list of user items for the current site
-* `$PAGINATION['THIS']`: Contains the current site number of the list navigation
-* `$PAGINATION['LAST']`: Contains the last site number of the list navigation
-* `$PAGINATION['HTML']`: Contains the pagination template with the list navigation
+* `$PAGINATION`: [See reference for `@PAGINATION`]
 
 ## Category Item Template `html/category/item.php`
 Represents a single category to display within the list template.
@@ -200,6 +192,7 @@ Result template with a list of posts and the formular to repeat the search.
 * `$FORM['OPTIONS']['D']`: Contains a list of possible days to select
 * `$FORM['OPTIONS']['M']`: Contains a list of possible months to select
 * `$FORM['OPTIONS']['Y']`: Contains a list of possible years to select
+* `$PAGINATION`: [See reference for `@PAGINATION`]
 
 ## Pagination Template `html/pagination.php`
 Contains the site navigation for post, page and user list (and for the home template)
@@ -295,3 +288,8 @@ Default template for error page 404 Not Found.
 * `$USER['ATTR']['MAILADDR']`**{!}**: Raw attribute data from database column `mailaddr`
 * `$USER['ATTR']['TIME_INSERT']`: Raw attribute data from database column `time_insert`
 * `$USER['ATTR']['TIME_UPDATE']`: Raw attribute data from database column `time_update`
+
+### `@PAGINATION`
+* `$PAGINATION['THIS']`: Contains the current site number of the list navigation
+* `$PAGINATION['LAST']`: Contains the last site number of the list navigation
+* `$PAGINATION['HTML']`: Contains the pagination template with the list navigation
