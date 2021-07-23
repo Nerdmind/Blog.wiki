@@ -78,7 +78,7 @@ Number of items to display per-site on overview sites.
 ## Feed size
 Number of items to display within the RSS feed.
 
-* `PAGE.FEED_SIZE`: [integer: `25`]
+* `PAGE.FEED_SIZE`: [integer: `10`]
 
 ## Slug URLs
 Enable or disable the use of slug URLs for item permalinks. If disabled, the unique primary item ID is used instead.
