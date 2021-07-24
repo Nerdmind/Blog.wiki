@@ -134,8 +134,3 @@ The `ORDER BY` clause for item sorting within the RSS feed. You can use each col
 **Note:** It depends on the RSS reader how the content is sorted. The settings here are only for the sorting of the content **in the raw XML** source code, but it is nevertheless a good idea to sort them in the order as they shall appear in the RSS reader.
 
 * `POST.FEED_SORT`: [string: `'time_insert DESC'`]
-
-## Feed `<guid>` hash
-Item attributes (database columns) to use to generate the `<guid>` value for the RSS feed items.
-
-* `POST.FEED_GUID`: [array: `['id', 'time_insert']`]

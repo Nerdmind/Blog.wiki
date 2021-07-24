@@ -226,7 +226,6 @@ Default template for error page 404 Not Found.
 
 ### `@CATEGORY`
 * `$CATEGORY['URL']`: Contains the complete URL to the category content
-* `$CATEGORY['GUID']`: Contains a pseudo-guid of the category
 * `$CATEGORY['ARGV']`: Contains the arguments parsed as key->value array
 * `$CATEGORY['FILE']['LIST']`: List of extracted image URLs from the body
 * `$CATEGORY['BODY']['TEXT'] ()`: Pre-parsed content of the category body
@@ -242,7 +241,6 @@ Default template for error page 404 Not Found.
 
 ### `@PAGE`
 * `$PAGE['URL']`: Contains the complete URL to the page content
-* `$PAGE['GUID']`: Contains a pseudo-guid of the page
 * `$PAGE['ARGV']`: Contains the arguments parsed as key->value array
 * `$PAGE['FILE']['LIST']`: List of extracted image URLs from the body
 * `$PAGE['BODY']['TEXT'] ()`: Pre-parsed content of the page body
@@ -258,7 +256,6 @@ Default template for error page 404 Not Found.
 
 ### `@POST`
 * `$POST['URL']`: Contains the complete URL to the post content
-* `$POST['GUID']`: Contains a pseudo-guid of the post
 * `$POST['ARGV']`: Contains the arguments parsed as key->value array
 * `$POST['FILE']['LIST']`: List of extracted image URLs from the body"
 * `$POST['BODY']['TEXT'] ()`: Pre-parsed content of the post body
@@ -274,7 +271,6 @@ Default template for error page 404 Not Found.
 
 ### `@USER`
 * `$USER['URL']`: Contains the complete URL to the user
-* `$USER['GUID']`: Contains a pseudo-guid of the user content
 * `$USER['ARGV']`: Contains the arguments parsed as key->value array
 * `$USER['FILE']['LIST']`: List of extracted image URLs from the body
 * `$USER['BODY']['TEXT'] ()`: Pre-parsed content of the user body
