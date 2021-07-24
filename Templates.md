@@ -235,7 +235,7 @@ Default template for error page 404 Not Found.
 * `$CATEGORY['ATTR']['SLUG']`**{!}**: Raw attribute data from database column `slug`
 * `$CATEGORY['ATTR']['NAME']`**{!}**: Raw attribute data from database column `name`
 * `$CATEGORY['ATTR']['BODY']`**{!}**: Raw attribute data from database column `body`
-* `$CATEGORY['ATTR']['ARGV']`: Raw attribute data from database column `argv`
+* `$CATEGORY['ATTR']['ARGV']`:**{!}** Raw attribute data from database column `argv`
 * `$CATEGORY['ATTR']['TIME_INSERT']`: Raw attribute data from database column `time_insert`
 * `$CATEGORY['ATTR']['TIME_UPDATE']`: Raw attribute data from database column `time_update`
 
@@ -250,7 +250,7 @@ Default template for error page 404 Not Found.
 * `$PAGE['ATTR']['SLUG']`**{!}**: Raw attribute data from database column `slug`
 * `$PAGE['ATTR']['NAME']`**{!}**: Raw attribute data from database column `name`
 * `$PAGE['ATTR']['BODY']`**{!}**: Raw attribute data from database column `body`
-* `$PAGE['ATTR']['ARGV']`: Raw attribute data from database column `argv`
+* `$PAGE['ATTR']['ARGV']`:**{!}** Raw attribute data from database column `argv`
 * `$PAGE['ATTR']['TIME_INSERT']`: Raw attribute data from database column `time_insert`
 * `$PAGE['ATTR']['TIME_UPDATE']`: Raw attribute data from database column `time_update`
 
@@ -265,7 +265,7 @@ Default template for error page 404 Not Found.
 * `$POST['ATTR']['SLUG']`**{!}**: Raw attribute data from database column `slug`
 * `$POST['ATTR']['NAME']`**{!}**: Raw attribute data from database column `name`
 * `$POST['ATTR']['BODY']`**{!}**: Raw attribute data from database column `body`
-* `$POST['ATTR']['ARGV']`: Raw attribute data from database column `argv`
+* `$POST['ATTR']['ARGV']`:**{!}** Raw attribute data from database column `argv`
 * `$POST['ATTR']['TIME_INSERT']`: Raw attribute data from database column `time_insert`
 * `$POST['ATTR']['TIME_UPDATE']`: Raw attribute data from database column `time_update`
 
@@ -278,7 +278,7 @@ Default template for error page 404 Not Found.
 * `$USER['ATTR']['ID']`: Raw attribute data from database column `id`
 * `$USER['ATTR']['SLUG']`**{!}**: Raw attribute data from database column `slug`
 * `$USER['ATTR']['BODY']`**{!}**: Raw attribute data from database column `body`
-* `$USER['ATTR']['ARGV']`: Raw attribute data from database column `argv`
+* `$USER['ATTR']['ARGV']`:**{!}** Raw attribute data from database column `argv`
 * `$USER['ATTR']['USERNAME']`**{!}**: Raw attribute data from database column `username`
 * `$USER['ATTR']['FULLNAME']`**{!}**: Raw attribute data from database column `fullname`
 * `$USER['ATTR']['MAILADDR']`**{!}**: Raw attribute data from database column `mailaddr`
