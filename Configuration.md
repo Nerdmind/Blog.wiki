@@ -88,8 +88,8 @@ Enable or disable the use of slug URLs for item permalinks. If disabled, the uni
 * `POST.SLUG_URLS`: [bool: `TRUE`|`FALSE`]
 * `USER.SLUG_URLS`: [bool: `TRUE`|`FALSE`]
 
-## Single redirects
-Enable or disable the redirection from the overviews to the items primary page if only one item of the specific type exists. For example, if you only have one user and `USER.REDIRECT_SINGLE` is set to `TRUE`, requests to `/user/` will be automatically redirected to `/user/username/` (or `/user/id/`).
+## Redirect single items
+Enable or disable the redirection from the overviews to the items primary page if only one item of the specific type exists. For example, if you only have one user and `USER.REDIRECT_SINGLE` is set to `TRUE`, requests to `/user/` will be automatically `302`-redirected to `/user/username/` (or `/user/id/`).
 
 * `CATEGORY.REDIRECT_SINGLE`: [bool: `TRUE`|`FALSE`]
 * `PAGE.REDIRECT_SINGLE`: [bool: `TRUE`|`FALSE`]
