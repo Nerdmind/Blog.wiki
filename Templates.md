@@ -211,6 +211,8 @@ Represents a single post to display within the feed template.
 
 * `$POST`: [See reference for `@POST`]
 * `$USER`: [See reference for `@USER`]
+* `$CATEGORY`: [See reference for `@CATEGORY`]
+* `$CATEGORIES`: Contains a list of `@CATEGORY` arrays (the parents and the direct category itself)
 
 ## 403 Template `html/403.php`
 Default template for error page 403 Forbidden.
