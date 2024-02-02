@@ -1,8 +1,8 @@
-The so-called *content functions* are a feature of this blogging system that gives you an easy way to reference another item of your blog from the content of any other item, without the need to hard link the URL of the referenced item.
+The so-called *content functions* are a feature of this blogging system that gives you an easy way to reference another entity of your blog from the content of any other entity, without the need to hard link the URL of the referenced entity.
 
 This document explains the available *content functions* that are shipped with the system by default and shows you how to add your own customized *content functions* to do some interesting things and prevent repetitive lines of text in your content.
 
-**Note:** There is a second older syntax for the so-called *content tags* (like `{POST[1]}`) which are deprecated now. They are still supported and will still be parsed and transformed, but please do not use them anymore if you can use the much more powerful *content functions* described in this document.
+**Note:** There is a second older syntax for the so-called *content tags* (like `{POST[1]}`) which are deprecated. They will still be parsed and transformed, but please do not use them anymore if you can use the much more powerful *content functions* described in this document. It's planned to remove parsing/transforming support for the *content tags* soon!
 
 ## Registered default functions
 The table below contains all default *content functions* you can use.
@@ -28,7 +28,7 @@ After the opening curly brace (and the optional blank space), the name of the *c
 
 Parameters (or "arguments") for the *content function* are separated from the function name by a required colon (`:`) and a required blank space. The parameter list consists of either integer values (`123`) or string values (`"Hello"`).
 
-String values must be put between double quotes (`"`) while integer values do not need quotes around. Multiple parameters are separated from each other by a required comma (`,`) with an optional blank space directly after the comma.
+String values must be put between double (`"`) or single (`'`) quotes while integer values do not need quotes around. Multiple parameters are separated from each other by a required comma (`,`) with an optional blank space directly after the comma. It is possible to escape quotes in string arguments by preceding them with a backslash (`\`).
 
 **Note:** The parameters passed to the PHP callback function are (currently) always of type `string`!
 
@@ -36,6 +36,11 @@ String values must be put between double quotes (`"`) while integer values do no
 ~~~
 {BASE_URL: "readme.md"}
 {CATEGORY: 1, "Look at this category!"}
+~~~
+
+### Example: Escape quotes in string arguments
+~~~
+{POST: 1, "And then he said: \"Hello\""}
 ~~~
 
 ## How to add custom functions?
