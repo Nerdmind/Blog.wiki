@@ -32,7 +32,7 @@
 	│   ├── de.php
 	│   └── en.php
 	│   └── […]
-	└── rsrc
+	└── static
 	    └── […]
 
 ## Global `html/*`

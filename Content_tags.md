@@ -5,13 +5,13 @@ This means that users who are still using the old syntax in their entities' cont
 ## List of old content tags
 This table contains all hardcoded *content tags* that existed.
 
-| Tag    | Description                                   | Parameters      |
-|--------|-----------------------------------------------|-----------------|
-| `BASE` | Return pure URL relative to root directory.   | `(string) path` |
-| `FILE` | Return pure URL relative to `rsrc` directory. | `(string) path` |
-| `PAGE` | Return pure URL to a **page** entity.         | `(int) id`      |
-| `POST` | Return pure URL to a **post** entity.         | `(int) id`      |
-| `USER` | Return pure URL to a **user** entity.         | `(int) id`      |
+| Tag    | Description                                     | Parameters      |
+|--------|-------------------------------------------------|-----------------|
+| `BASE` | Return pure URL relative to root directory.     | `(string) path` |
+| `FILE` | Return pure URL relative to `static` directory. | `(string) path` |
+| `PAGE` | Return pure URL to a **page** entity.           | `(int) id`      |
+| `POST` | Return pure URL to a **post** entity.           | `(int) id`      |
+| `USER` | Return pure URL to a **user** entity.           | `(int) id`      |
 
 ## Usage examples
 ~~~md
@@ -32,7 +32,7 @@ Hello. Check out [my new post](https://hostname/post/new-post/)!
 ~~~
 
 ~~~md
-![A cute kitten](https://hostname/rsrc/images/cats/kitten.jpg)
+![A cute kitten](https://hostname/static/images/cats/kitten.jpg)
 ~~~
 
 ~~~md
