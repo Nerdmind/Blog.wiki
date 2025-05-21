@@ -106,7 +106,7 @@ Represents a single category to display within the list template.
 
 * `$CATEGORY`: [See reference for `@CATEGORY`]
 * `$CATEGORIES`: Contains a list of `@CATEGORY` arrays (the parents and the direct category itself)
-* `$IS_ROOT`: Boolean if this category item is in the root list or if it is a child of some category
+* `$IS_ROOT`: Is this item template (not the entity!) is **part of the root category list on `/category/`**. It does **not** mean that this *category entity* is a "root category" (a category without any parents).
 * `$COUNT['POST']`: Contains the number of posts published in this category
 * `$COUNT['CHILDREN']`: Contains the number of children categories
 
